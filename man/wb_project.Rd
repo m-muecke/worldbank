@@ -19,35 +19,35 @@ wb_project(
 )
 }
 \arguments{
-\item{id}{(\code{NULL} | \code{character()})\cr
+\item{id}{(\code{character()} | \code{NULL})\cr
 Project ID(s) to query, e.g. \code{"P163868"} or \code{c("P163868", "P180429")}. Default \code{NULL}.
 If provided, other filters are ignored.}
 
-\item{country}{(\code{NULL} | \code{character()})\cr
+\item{country}{(\code{character()} | \code{NULL})\cr
 Two-character World Bank country code(s) to filter by, e.g. \code{"BR"} or \code{c("BR", "IN")}.
 Regional aggregates such as \code{"1W"} (World) or \code{"3A"} (Africa) are also accepted. Matching is
 case insensitive, and projects for any of the given codes are returned. Default \code{NULL}.}
 
-\item{status}{(\code{NULL} | \code{character()})\cr
+\item{status}{(\code{character()} | \code{NULL})\cr
 Project status(es) to filter by, each one of \code{"active"}, \code{"closed"}, \code{"dropped"}, or
 \code{"pipeline"}. Projects with any of the given statuses are returned. Default \code{NULL}.}
 
-\item{region}{(\code{NULL} | \code{character()})\cr
+\item{region}{(\code{character()} | \code{NULL})\cr
 Region name(s) to filter by, e.g. \code{"South Asia"}. Matching is case insensitive and by
 substring, so \code{"Africa"} also matches \code{"Eastern and Southern Africa"} and
 \code{"Middle East and North Africa"}. Projects matching any of the given names are returned.
 Default \code{NULL}.}
 
-\item{search}{(\code{NULL} | \code{character(1)})\cr
+\item{search}{(\code{character(1)} | \code{NULL})\cr
 Free-text search term. Default \code{NULL}.}
 
-\item{start_date}{(\code{NULL} | \code{character(1)})\cr
+\item{start_date}{(\code{character(1)} | \code{NULL})\cr
 Board approval start date in \code{"YYYY-MM-DD"} format. Default \code{NULL}.}
 
-\item{end_date}{(\code{NULL} | \code{character(1)})\cr
+\item{end_date}{(\code{character(1)} | \code{NULL})\cr
 Board approval end date in \code{"YYYY-MM-DD"} format. Default \code{NULL}.}
 
-\item{limit}{(\code{NULL} | \code{integer(1)})\cr
+\item{limit}{(\code{integer(1)} | \code{NULL})\cr
 The maximum number of projects to return. Default \code{NULL}. If \code{NULL}, all matching projects are
 returned, which can take many requests for broad queries. Projects are returned in descending
 order of \code{id}, so the most recently created projects come first.}

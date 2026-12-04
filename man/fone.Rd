@@ -22,7 +22,7 @@ The ID of the associated resource.}
 \item{...}{(\code{any})\cr
 Additional arguments passed to the request.}
 
-\item{limit}{(\code{NULL} | \code{integer(1)})\cr
+\item{limit}{(\code{integer(1)} | \code{NULL})\cr
 The maximum number of rows to return. Default \code{NULL}.
 If \code{NULL}, all rows are returned.}
 

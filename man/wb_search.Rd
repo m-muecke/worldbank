@@ -25,7 +25,7 @@ Regular expression to match.}
 \item{fields}{(\code{character()})\cr
 Columns of the indicator catalog to search. Default \code{c("id", "name", "source_note")}.}
 
-\item{catalog}{(\code{NULL} | \code{data.frame()})\cr
+\item{catalog}{(\code{data.frame()} | \code{NULL})\cr
 Optional pre-fetched indicator catalog. If \code{NULL} (default), \code{\link[=wb_indicator]{wb_indicator()}} is called.}
 
 \item{lang}{(\code{character(1)})\cr
@@ -37,7 +37,7 @@ Whether the match should be case insensitive. Default \code{TRUE}.}
 \item{fixed}{(\code{logical(1)})\cr
 Whether to match \code{pattern} as a literal string. See \code{\link[=grepl]{grepl()}} for details. Default \code{FALSE}.}
 
-\item{source}{(\code{NULL} | \code{integer(1)})\cr
+\item{source}{(\code{integer(1)} | \code{NULL})\cr
 ID of the source to query, as listed by \code{\link[=wb_source]{wb_source()}}. Only used when \code{catalog} is \code{NULL}.
 Default \code{NULL}, which uses the API default.}
 

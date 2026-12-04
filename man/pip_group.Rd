@@ -23,20 +23,20 @@ pip_group(
 )
 }
 \arguments{
-\item{country}{(\code{NULL} | \code{character()})\cr
+\item{country}{(\code{character()} | \code{NULL})\cr
 Countries for which statistics are to be computed, specified as ISO3 codes. Default \code{NULL}.}
 
-\item{year}{(\code{NULL} | \code{character()} | \code{numeric()})\cr
+\item{year}{(\code{character()} | \code{numeric()} | \code{NULL})\cr
 Years for which statistics are to be computed, specified as YYYY, or \code{"all"} for every
 available year or \code{"MRV"} for the most recent year. Default \code{NULL}, which returns every
 available year.}
 
-\item{povline}{(\code{NULL} | \code{numeric(1)})\cr
+\item{povline}{(\code{numeric(1)} | \code{NULL})\cr
 Poverty line to be used to compute poverty measures, between \code{0} and \code{2700}. Poverty lines
 are only accepted up to 3 decimals. Default \code{NULL}, which uses the international poverty
 line of the requested \code{ppp_version}, e.g. \code{3} for 2021 PPPs and \code{2.15} for 2017 PPPs.}
 
-\item{popshare}{(\code{NULL} | \code{numeric(1)})\cr
+\item{popshare}{(\code{numeric(1)} | \code{NULL})\cr
 Proportion of the population living below the poverty line, between \code{0} and \code{1}. Takes
 precedence over \code{povline}: if both are supplied, the poverty line is derived from \code{popshare}.
 Default \code{NULL}.}
@@ -56,13 +56,13 @@ Level of reporting for the statistics. Default \code{"all"}.}
 \item{additional_ind}{(\code{logical(1)})\cr
 Whether to include additional indicators. Default \code{FALSE}.}
 
-\item{release_version}{(\code{NULL} | \code{character(1)} | \code{numeric(1)})\cr
+\item{release_version}{(\code{character(1)} | \code{numeric(1)} | \code{NULL})\cr
 Version of the data release in YYYYMMDD format. Default \code{NULL}.}
 
-\item{ppp_version}{(\code{NULL} | \code{character(1)} | \code{numeric(1)})\cr
+\item{ppp_version}{(\code{character(1)} | \code{numeric(1)} | \code{NULL})\cr
 Version of the data in YYYY format. Default \code{NULL}.}
 
-\item{version}{(\code{NULL} | \code{character(1)})\cr
+\item{version}{(\code{character(1)} | \code{NULL})\cr
 Version of the data. Default \code{NULL}.}
 }
 \value{

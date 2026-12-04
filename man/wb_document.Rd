@@ -19,32 +19,32 @@ wb_document(
 )
 }
 \arguments{
-\item{search}{(\code{NULL} | \code{character(1)})\cr
+\item{search}{(\code{character(1)} | \code{NULL})\cr
 Free-text search term. Default \code{NULL}.}
 
-\item{country}{(\code{NULL} | \code{character()})\cr
+\item{country}{(\code{character()} | \code{NULL})\cr
 Two-character World Bank country code(s) to filter by, e.g. \code{"BR"} or \code{c("BR", "IN")}.
 Matching is case insensitive, and documents for any of the given codes are returned.
 Default \code{NULL}.}
 
-\item{type}{(\code{NULL} | \code{character()})\cr
+\item{type}{(\code{character()} | \code{NULL})\cr
 Document type(s) to filter by, e.g. \code{"Report"} or \code{"Project Appraisal Document"}. Documents
 of any of the given types are returned. Default \code{NULL}.}
 
-\item{project}{(\code{NULL} | \code{character()})\cr
+\item{project}{(\code{character()} | \code{NULL})\cr
 Project ID(s) to filter by, e.g. \code{"P180429"}. Documents for any of the given projects are
 returned. Default \code{NULL}.}
 
-\item{start_date}{(\code{NULL} | \code{character(1)})\cr
+\item{start_date}{(\code{character(1)} | \code{NULL})\cr
 Document start date in \code{"YYYY-MM-DD"} format. Default \code{NULL}.}
 
-\item{end_date}{(\code{NULL} | \code{character(1)})\cr
+\item{end_date}{(\code{character(1)} | \code{NULL})\cr
 Document end date in \code{"YYYY-MM-DD"} format. Default \code{NULL}.}
 
-\item{id}{(\code{NULL} | \code{character()})\cr
+\item{id}{(\code{character()} | \code{NULL})\cr
 Document ID(s) to filter by, as returned in the \code{id} column. Default \code{NULL}.}
 
-\item{limit}{(\code{NULL} | \code{integer(1)})\cr
+\item{limit}{(\code{integer(1)} | \code{NULL})\cr
 The maximum number of documents to return. Default \code{NULL}. If \code{NULL}, all matching documents
 are returned, which can take many requests for broad queries. Documents are returned in
 descending order of \code{date}, so the most recent documents come first.}

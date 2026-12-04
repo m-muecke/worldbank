@@ -28,7 +28,7 @@ wb_language <- function() {
 #'
 #' List all lending types supported by the World Bank API.
 #'
-#' @param type (`NULL` | `character()`)\cr
+#' @param type (`character()` | `NULL`)\cr
 #'   Lending type to query. Default `NULL`. If `NULL`, all types are returned.
 #' @param lang (`character(1)`)\cr
 #'   Language to query. Default `"en"`.
@@ -65,7 +65,7 @@ wb_lending_type <- function(type = NULL, lang = "en") {
 #'
 #' List all income levels supported by the World Bank API.
 #'
-#' @param income (`NULL` | `character()`)\cr
+#' @param income (`character()` | `NULL`)\cr
 #'   Income level to query. Default `NULL`. If `NULL`, all levels are returned.
 #' @param lang (`character(1)`)\cr
 #'   Language to query. Default `"en"`.
@@ -102,7 +102,7 @@ wb_income_level <- function(income = NULL, lang = "en") {
 #'
 #' List all sources supported by the World Bank API.
 #'
-#' @param source (`NULL` | `character()`)\cr
+#' @param source (`character()` | `NULL`)\cr
 #'   Source to query. Default `NULL`. If `NULL`, all sources are returned.
 #' @param lang (`character(1)`)\cr
 #'   Language to query. Default `"en"`.
@@ -152,7 +152,7 @@ wb_source <- function(source = NULL, lang = "en") {
 #'
 #' List all topics supported by the World Bank API.
 #'
-#' @param topic (`NULL` | `character()`)\cr
+#' @param topic (`character()` | `NULL`)\cr
 #'   Topic to query. Default `NULL`. If `NULL`, all topics are returned.
 #' @param lang (`character(1)`)\cr
 #'   Language to query. Default `"en"`.
@@ -190,7 +190,7 @@ wb_topic <- function(topic = NULL, lang = "en") {
 #'
 #' List all regions supported by the World Bank API.
 #'
-#' @param region (`NULL` | `character()`)\cr
+#' @param region (`character()` | `NULL`)\cr
 #'   Region to query. Default `NULL`. If `NULL`, all regions are returned.
 #' @param lang (`character(1)`)\cr
 #'   Language to query. Default `"en"`.
@@ -230,15 +230,15 @@ wb_region <- function(region = NULL, lang = "en") {
 #'
 #' List all countries supported by the World Bank API.
 #'
-#' @param country (`NULL` | `character()`)\cr
+#' @param country (`character()` | `NULL`)\cr
 #'   Country to query. Default `NULL`. If `NULL`, all countries are returned.
 #' @param lang (`character(1)`)\cr
 #'   Language to query. Default `"en"`.
-#' @param region (`NULL` | `character()`)\cr
+#' @param region (`character()` | `NULL`)\cr
 #'   Region codes to filter by, as listed in the `code` column of [wb_region()]. Default `NULL`.
-#' @param income_level (`NULL` | `character()`)\cr
+#' @param income_level (`character()` | `NULL`)\cr
 #'   Income level IDs to filter by, as listed by [wb_income_level()]. Default `NULL`.
-#' @param lending_type (`NULL` | `character()`)\cr
+#' @param lending_type (`character()` | `NULL`)\cr
 #'   Lending type IDs to filter by, as listed by [wb_lending_type()]. Default `NULL`.
 #' @returns A `data.frame()` with the available countries. The columns are:
 #' * `country_id`: The country ID.
@@ -324,11 +324,11 @@ wb_country <- function(
 #'
 #' List all indicators supported by the World Bank API.
 #'
-#' @param indicator (`NULL` | `character(1)`)\cr
+#' @param indicator (`character(1)` | `NULL`)\cr
 #'   Indicator to query. Default `NULL`. If `NULL`, all indicators are returned.
 #' @param lang (`character(1)`)\cr
 #'   Language to query. Default `"en"`.
-#' @param source (`NULL` | `integer(1)`)\cr
+#' @param source (`integer(1)` | `NULL`)\cr
 #'   ID of the source to query, as listed by [wb_source()]. Default `NULL`, which uses the API
 #'   default.
 #' @returns A `data.frame()` with the available indicators. Since an indicator can have several
@@ -398,7 +398,7 @@ wb_indicator <- function(indicator = NULL, lang = "en", source = NULL) {
 #'   Regular expression to match.
 #' @param fields (`character()`)\cr
 #'   Columns of the indicator catalog to search. Default `c("id", "name", "source_note")`.
-#' @param catalog (`NULL` | `data.frame()`)\cr
+#' @param catalog (`data.frame()` | `NULL`)\cr
 #'   Optional pre-fetched indicator catalog. If `NULL` (default), [wb_indicator()] is called.
 #' @param lang (`character(1)`)\cr
 #'   Language to query. Only used when `catalog` is `NULL`. Default `"en"`.
@@ -406,7 +406,7 @@ wb_indicator <- function(indicator = NULL, lang = "en", source = NULL) {
 #'   Whether the match should be case insensitive. Default `TRUE`.
 #' @param fixed (`logical(1)`)\cr
 #'   Whether to match `pattern` as a literal string. See [grepl()] for details. Default `FALSE`.
-#' @param source (`NULL` | `integer(1)`)\cr
+#' @param source (`integer(1)` | `NULL`)\cr
 #'   ID of the source to query, as listed by [wb_source()]. Only used when `catalog` is `NULL`.
 #'   Default `NULL`, which uses the API default.
 #' @param ... (`any`)\cr
@@ -539,21 +539,21 @@ read_wdi <- function(dir) {
 #'
 #' @param indicator (`character()`)\cr
 #'   Indicators to query.
-#' @param country (`NULL` | `character()`)\cr
+#' @param country (`character()` | `NULL`)\cr
 #'   Countries to query. Default `NULL`. If `NULL`, all countries are returned.
 #' @param lang (`character(1)`)\cr
 #'   Language to query. Default `"en"`.
-#' @param start_date (`NULL` | `character(1)` | `integer(1)`)\cr
+#' @param start_date (`character(1)` | `integer(1)` | `NULL`)\cr
 #'   Start date to query. Default `NULL`. Supported formats:
 #'   * YYYY for yearly data (e.g. `2020` or `"2020"`)
 #'   * YYYYQ\[1-4\] for quarterly data (e.g. `"2020Q1"`)
 #'   * YYYYM\[1-12\] for monthly data (e.g. `"2020M02"`)
-#' @param end_date (`NULL` | `character(1)` | `integer(1)`)\cr
+#' @param end_date (`character(1)` | `integer(1)` | `NULL`)\cr
 #'   End date to query, in the same format as start_date. Default `NULL`. If only one of
 #'   `start_date` and `end_date` is given, only observations for that single date are returned.
-#' @param mrv (`NULL` | `integer(1)`)\cr
+#' @param mrv (`integer(1)` | `NULL`)\cr
 #'   Most recent values to return. An alternative to `start_date`/`end_date`. Default `NULL`.
-#' @param mrnev (`NULL` | `integer(1)`)\cr
+#' @param mrnev (`integer(1)` | `NULL`)\cr
 #'   Most recent non-empty values to return for each country. Unlike `mrv`, which returns the
 #'   same most recent dates for every country and drops countries without a value for them, the
 #'   dates can differ between countries. An alternative to `start_date`/`end_date` and `mrv`.
@@ -564,7 +564,7 @@ read_wdi <- function(dir) {
 #' @param footnote (`logical(1)`)\cr
 #'   Whether to return the footnotes published alongside the observations, such as uncertainty
 #'   bounds or the survey a figure was derived from. Default `FALSE`.
-#' @param source (`NULL` | `integer(1)`)\cr
+#' @param source (`integer(1)` | `NULL`)\cr
 #'   ID of the database to query, as listed by [wb_source()]. Default `NULL`, which uses the
 #'   World Development Indicators for indicators published there. Set this to get an indicator's
 #'   values from another database, which can differ from those in the World Development

@@ -16,19 +16,19 @@ wb_country(
 )
 }
 \arguments{
-\item{country}{(\code{NULL} | \code{character()})\cr
+\item{country}{(\code{character()} | \code{NULL})\cr
 Country to query. Default \code{NULL}. If \code{NULL}, all countries are returned.}
 
 \item{lang}{(\code{character(1)})\cr
 Language to query. Default \code{"en"}.}
 
-\item{region}{(\code{NULL} | \code{character()})\cr
+\item{region}{(\code{character()} | \code{NULL})\cr
 Region codes to filter by, as listed in the \code{code} column of \code{\link[=wb_region]{wb_region()}}. Default \code{NULL}.}
 
-\item{income_level}{(\code{NULL} | \code{character()})\cr
+\item{income_level}{(\code{character()} | \code{NULL})\cr
 Income level IDs to filter by, as listed by \code{\link[=wb_income_level]{wb_income_level()}}. Default \code{NULL}.}
 
-\item{lending_type}{(\code{NULL} | \code{character()})\cr
+\item{lending_type}{(\code{character()} | \code{NULL})\cr
 Lending type IDs to filter by, as listed by \code{\link[=wb_lending_type]{wb_lending_type()}}. Default \code{NULL}.}
 }
 \value{

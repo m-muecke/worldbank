@@ -2,25 +2,25 @@
 #'
 #' Search the World Bank Documents & Reports archive from the Documents & Reports API.
 #'
-#' @param search (`NULL` | `character(1)`)\cr
+#' @param search (`character(1)` | `NULL`)\cr
 #'   Free-text search term. Default `NULL`.
-#' @param country (`NULL` | `character()`)\cr
+#' @param country (`character()` | `NULL`)\cr
 #'   Two-character World Bank country code(s) to filter by, e.g. `"BR"` or `c("BR", "IN")`.
 #'   Matching is case insensitive, and documents for any of the given codes are returned.
 #'   Default `NULL`.
-#' @param type (`NULL` | `character()`)\cr
+#' @param type (`character()` | `NULL`)\cr
 #'   Document type(s) to filter by, e.g. `"Report"` or `"Project Appraisal Document"`. Documents
 #'   of any of the given types are returned. Default `NULL`.
-#' @param project (`NULL` | `character()`)\cr
+#' @param project (`character()` | `NULL`)\cr
 #'   Project ID(s) to filter by, e.g. `"P180429"`. Documents for any of the given projects are
 #'   returned. Default `NULL`.
-#' @param start_date (`NULL` | `character(1)`)\cr
+#' @param start_date (`character(1)` | `NULL`)\cr
 #'   Document start date in `"YYYY-MM-DD"` format. Default `NULL`.
-#' @param end_date (`NULL` | `character(1)`)\cr
+#' @param end_date (`character(1)` | `NULL`)\cr
 #'   Document end date in `"YYYY-MM-DD"` format. Default `NULL`.
-#' @param id (`NULL` | `character()`)\cr
+#' @param id (`character()` | `NULL`)\cr
 #'   Document ID(s) to filter by, as returned in the `id` column. Default `NULL`.
-#' @param limit (`NULL` | `integer(1)`)\cr
+#' @param limit (`integer(1)` | `NULL`)\cr
 #'   The maximum number of documents to return. Default `NULL`. If `NULL`, all matching documents
 #'   are returned, which can take many requests for broad queries. Documents are returned in
 #'   descending order of `date`, so the most recent documents come first.

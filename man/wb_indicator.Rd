@@ -10,13 +10,13 @@
 wb_indicator(indicator = NULL, lang = "en", source = NULL)
 }
 \arguments{
-\item{indicator}{(\code{NULL} | \code{character(1)})\cr
+\item{indicator}{(\code{character(1)} | \code{NULL})\cr
 Indicator to query. Default \code{NULL}. If \code{NULL}, all indicators are returned.}
 
 \item{lang}{(\code{character(1)})\cr
 Language to query. Default \code{"en"}.}
 
-\item{source}{(\code{NULL} | \code{integer(1)})\cr
+\item{source}{(\code{integer(1)} | \code{NULL})\cr
 ID of the source to query, as listed by \code{\link[=wb_source]{wb_source()}}. Default \code{NULL}, which uses the API
 default.}
 }

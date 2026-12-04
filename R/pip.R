@@ -1,16 +1,16 @@
 #' Return main poverty and inequality statistics
 #'
-#' @param country (`NULL` | `character()`)\cr
+#' @param country (`character()` | `NULL`)\cr
 #'   Countries for which statistics are to be computed, specified as ISO3 codes. Default `NULL`.
-#' @param year (`NULL` | `character()` | `numeric()`)\cr
+#' @param year (`character()` | `numeric()` | `NULL`)\cr
 #'   Years for which statistics are to be computed, specified as YYYY, or `"all"` for every
 #'   available year or `"MRV"` for the most recent year. Default `NULL`, which returns every
 #'   available year.
-#' @param povline (`NULL` | `numeric(1)`)\cr
+#' @param povline (`numeric(1)` | `NULL`)\cr
 #'   Poverty line to be used to compute poverty measures, between `0` and `2700`. Poverty lines
 #'   are only accepted up to 3 decimals. Default `NULL`, which uses the international poverty
 #'   line of the requested `ppp_version`, e.g. `3` for 2021 PPPs and `2.15` for 2017 PPPs.
-#' @param popshare (`NULL` | `numeric(1)`)\cr
+#' @param popshare (`numeric(1)` | `NULL`)\cr
 #'   Proportion of the population living below the poverty line, between `0` and `1`. Takes
 #'   precedence over `povline`: if both are supplied, the poverty line is derived from `popshare`.
 #'   Default `NULL`.
@@ -24,11 +24,11 @@
 #'   Level of reporting for the statistics. Default `"all"`.
 #' @param additional_ind (`logical(1)`)\cr
 #'   Whether to include additional indicators. Default `FALSE`.
-#' @param release_version (`NULL` | `character(1)` | `numeric(1)`)\cr
+#' @param release_version (`character(1)` | `numeric(1)` | `NULL`)\cr
 #'   Version of the data release in YYYYMMDD format. Default `NULL`.
-#' @param ppp_version (`NULL` | `character(1)` | `numeric(1)`)\cr
+#' @param ppp_version (`character(1)` | `numeric(1)` | `NULL`)\cr
 #'   Version of the data in YYYY format. Default `NULL`.
-#' @param version (`NULL` | `character(1)`)\cr
+#' @param version (`character(1)` | `NULL`)\cr
 #'   Version of the data. Default `NULL`.
 #' @returns A `data.frame()` with the requested statistics.
 #' @source <https://pip.worldbank.org/api>
@@ -242,7 +242,7 @@ pip_citation <- function(
 
 #' Return auxiliary data tables
 #'
-#' @param table (`NULL` | `character(1)`)\cr
+#' @param table (`character(1)` | `NULL`)\cr
 #'   Table to be returned. Default `NULL`.
 #' @inheritParams pip_data
 #' @returns A `character()` with the available tables, or a `data.frame()` with the table data.

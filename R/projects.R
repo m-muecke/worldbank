@@ -2,28 +2,28 @@
 #'
 #' Query World Bank project data from the Projects API.
 #'
-#' @param id (`NULL` | `character()`)\cr
+#' @param id (`character()` | `NULL`)\cr
 #'   Project ID(s) to query, e.g. `"P163868"` or `c("P163868", "P180429")`. Default `NULL`.
 #'   If provided, other filters are ignored.
-#' @param country (`NULL` | `character()`)\cr
+#' @param country (`character()` | `NULL`)\cr
 #'   Two-character World Bank country code(s) to filter by, e.g. `"BR"` or `c("BR", "IN")`.
 #'   Regional aggregates such as `"1W"` (World) or `"3A"` (Africa) are also accepted. Matching is
 #'   case insensitive, and projects for any of the given codes are returned. Default `NULL`.
-#' @param status (`NULL` | `character()`)\cr
+#' @param status (`character()` | `NULL`)\cr
 #'   Project status(es) to filter by, each one of `"active"`, `"closed"`, `"dropped"`, or
 #'   `"pipeline"`. Projects with any of the given statuses are returned. Default `NULL`.
-#' @param region (`NULL` | `character()`)\cr
+#' @param region (`character()` | `NULL`)\cr
 #'   Region name(s) to filter by, e.g. `"South Asia"`. Matching is case insensitive and by
 #'   substring, so `"Africa"` also matches `"Eastern and Southern Africa"` and
 #'   `"Middle East and North Africa"`. Projects matching any of the given names are returned.
 #'   Default `NULL`.
-#' @param search (`NULL` | `character(1)`)\cr
+#' @param search (`character(1)` | `NULL`)\cr
 #'   Free-text search term. Default `NULL`.
-#' @param start_date (`NULL` | `character(1)`)\cr
+#' @param start_date (`character(1)` | `NULL`)\cr
 #'   Board approval start date in `"YYYY-MM-DD"` format. Default `NULL`.
-#' @param end_date (`NULL` | `character(1)`)\cr
+#' @param end_date (`character(1)` | `NULL`)\cr
 #'   Board approval end date in `"YYYY-MM-DD"` format. Default `NULL`.
-#' @param limit (`NULL` | `integer(1)`)\cr
+#' @param limit (`integer(1)` | `NULL`)\cr
 #'   The maximum number of projects to return. Default `NULL`. If `NULL`, all matching projects are
 #'   returned, which can take many requests for broad queries. Projects are returned in descending
 #'   order of `id`, so the most recently created projects come first.

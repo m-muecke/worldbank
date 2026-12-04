@@ -10,7 +10,7 @@
 wb_lending_type(type = NULL, lang = "en")
 }
 \arguments{
-\item{type}{(\code{NULL} | \code{character()})\cr
+\item{type}{(\code{character()} | \code{NULL})\cr
 Lending type to query. Default \code{NULL}. If \code{NULL}, all types are returned.}
 
 \item{lang}{(\code{character(1)})\cr

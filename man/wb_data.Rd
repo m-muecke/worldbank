@@ -38,13 +38,13 @@ wb_country_indicator(
 \item{indicator}{(\code{character()})\cr
 Indicators to query.}
 
-\item{country}{(\code{NULL} | \code{character()})\cr
+\item{country}{(\code{character()} | \code{NULL})\cr
 Countries to query. Default \code{NULL}. If \code{NULL}, all countries are returned.}
 
 \item{lang}{(\code{character(1)})\cr
 Language to query. Default \code{"en"}.}
 
-\item{start_date}{(\code{NULL} | \code{character(1)} | \code{integer(1)})\cr
+\item{start_date}{(\code{character(1)} | \code{integer(1)} | \code{NULL})\cr
 Start date to query. Default \code{NULL}. Supported formats:
 \itemize{
 \item YYYY for yearly data (e.g. \code{2020} or \code{"2020"})
@@ -52,14 +52,14 @@ Start date to query. Default \code{NULL}. Supported formats:
 \item YYYYM[1-12] for monthly data (e.g. \code{"2020M02"})
 }}
 
-\item{end_date}{(\code{NULL} | \code{character(1)} | \code{integer(1)})\cr
+\item{end_date}{(\code{character(1)} | \code{integer(1)} | \code{NULL})\cr
 End date to query, in the same format as start_date. Default \code{NULL}. If only one of
 \code{start_date} and \code{end_date} is given, only observations for that single date are returned.}
 
-\item{mrv}{(\code{NULL} | \code{integer(1)})\cr
+\item{mrv}{(\code{integer(1)} | \code{NULL})\cr
 Most recent values to return. An alternative to \code{start_date}/\code{end_date}. Default \code{NULL}.}
 
-\item{mrnev}{(\code{NULL} | \code{integer(1)})\cr
+\item{mrnev}{(\code{integer(1)} | \code{NULL})\cr
 Most recent non-empty values to return for each country. Unlike \code{mrv}, which returns the
 same most recent dates for every country and drops countries without a value for them, the
 dates can differ between countries. An alternative to \code{start_date}/\code{end_date} and \code{mrv}.
@@ -73,7 +73,7 @@ Whether to fill missing values by carrying forward the last available value. Onl
 Whether to return the footnotes published alongside the observations, such as uncertainty
 bounds or the survey a figure was derived from. Default \code{FALSE}.}
 
-\item{source}{(\code{NULL} | \code{integer(1)})\cr
+\item{source}{(\code{integer(1)} | \code{NULL})\cr
 ID of the database to query, as listed by \code{\link[=wb_source]{wb_source()}}. Default \code{NULL}, which uses the
 World Development Indicators for indicators published there. Set this to get an indicator's
 values from another database, which can differ from those in the World Development
