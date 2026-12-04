@@ -39,7 +39,7 @@ wb_search(
 
 - catalog:
 
-  (`NULL` \| [`data.frame()`](https://rdrr.io/r/base/data.frame.html))  
+  ([`data.frame()`](https://rdrr.io/r/base/data.frame.html) \| `NULL`)  
   Optional pre-fetched indicator catalog. If `NULL` (default),
   [`wb_indicator()`](https://m-muecke.github.io/worldbank/reference/wb_indicator.md)
   is called.
@@ -63,7 +63,7 @@ wb_search(
 
 - source:
 
-  (`NULL` \| `integer(1)`)  
+  (`integer(1)` \| `NULL`)  
   ID of the source to query, as listed by
   [`wb_source()`](https://m-muecke.github.io/worldbank/reference/wb_source.md).
   Only used when `catalog` is `NULL`. Default `NULL`, which uses the API

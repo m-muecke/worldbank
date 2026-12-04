@@ -45,7 +45,7 @@ wb_country_indicator(
 
 - country:
 
-  (`NULL` \| [`character()`](https://rdrr.io/r/base/character.html))  
+  ([`character()`](https://rdrr.io/r/base/character.html) \| `NULL`)  
   Countries to query. Default `NULL`. If `NULL`, all countries are
   returned.
 
@@ -56,7 +56,7 @@ wb_country_indicator(
 
 - start_date:
 
-  (`NULL` \| `character(1)` \| `integer(1)`)  
+  (`character(1)` \| `integer(1)` \| `NULL`)  
   Start date to query. Default `NULL`. Supported formats:
 
   - YYYY for yearly data (e.g. `2020` or `"2020"`)
@@ -67,20 +67,20 @@ wb_country_indicator(
 
 - end_date:
 
-  (`NULL` \| `character(1)` \| `integer(1)`)  
+  (`character(1)` \| `integer(1)` \| `NULL`)  
   End date to query, in the same format as start_date. Default `NULL`.
   If only one of `start_date` and `end_date` is given, only observations
   for that single date are returned.
 
 - mrv:
 
-  (`NULL` \| `integer(1)`)  
+  (`integer(1)` \| `NULL`)  
   Most recent values to return. An alternative to
   `start_date`/`end_date`. Default `NULL`.
 
 - mrnev:
 
-  (`NULL` \| `integer(1)`)  
+  (`integer(1)` \| `NULL`)  
   Most recent non-empty values to return for each country. Unlike `mrv`,
   which returns the same most recent dates for every country and drops
   countries without a value for them, the dates can differ between
@@ -102,7 +102,7 @@ wb_country_indicator(
 
 - source:
 
-  (`NULL` \| `integer(1)`)  
+  (`integer(1)` \| `NULL`)  
   ID of the database to query, as listed by
   [`wb_source()`](https://m-muecke.github.io/worldbank/reference/wb_source.md).
   Default `NULL`, which uses the World Development Indicators for

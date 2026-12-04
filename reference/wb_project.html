@@ -66,26 +66,26 @@
 
 
 <dl><dt id="arg-id">id<a class="anchor" aria-label="anchor" href="#arg-id"></a></dt>
-<dd><p>(<code>NULL</code> | <code><a href="https://rdrr.io/r/base/character.html" class="external-link">character()</a></code>)<br>
+<dd><p>(<code><a href="https://rdrr.io/r/base/character.html" class="external-link">character()</a></code> | <code>NULL</code>)<br>
 Project ID(s) to query, e.g. <code>"P163868"</code> or <code>c("P163868", "P180429")</code>. Default <code>NULL</code>.
 If provided, other filters are ignored.</p></dd>
 
 
 <dt id="arg-country">country<a class="anchor" aria-label="anchor" href="#arg-country"></a></dt>
-<dd><p>(<code>NULL</code> | <code><a href="https://rdrr.io/r/base/character.html" class="external-link">character()</a></code>)<br>
+<dd><p>(<code><a href="https://rdrr.io/r/base/character.html" class="external-link">character()</a></code> | <code>NULL</code>)<br>
 Two-character World Bank country code(s) to filter by, e.g. <code>"BR"</code> or <code>c("BR", "IN")</code>.
 Regional aggregates such as <code>"1W"</code> (World) or <code>"3A"</code> (Africa) are also accepted. Matching is
 case insensitive, and projects for any of the given codes are returned. Default <code>NULL</code>.</p></dd>
 
 
 <dt id="arg-status">status<a class="anchor" aria-label="anchor" href="#arg-status"></a></dt>
-<dd><p>(<code>NULL</code> | <code><a href="https://rdrr.io/r/base/character.html" class="external-link">character()</a></code>)<br>
+<dd><p>(<code><a href="https://rdrr.io/r/base/character.html" class="external-link">character()</a></code> | <code>NULL</code>)<br>
 Project status(es) to filter by, each one of <code>"active"</code>, <code>"closed"</code>, <code>"dropped"</code>, or
 <code>"pipeline"</code>. Projects with any of the given statuses are returned. Default <code>NULL</code>.</p></dd>
 
 
 <dt id="arg-region">region<a class="anchor" aria-label="anchor" href="#arg-region"></a></dt>
-<dd><p>(<code>NULL</code> | <code><a href="https://rdrr.io/r/base/character.html" class="external-link">character()</a></code>)<br>
+<dd><p>(<code><a href="https://rdrr.io/r/base/character.html" class="external-link">character()</a></code> | <code>NULL</code>)<br>
 Region name(s) to filter by, e.g. <code>"South Asia"</code>. Matching is case insensitive and by
 substring, so <code>"Africa"</code> also matches <code>"Eastern and Southern Africa"</code> and
 <code>"Middle East and North Africa"</code>. Projects matching any of the given names are returned.
@@ -93,22 +93,22 @@ Default <code>NULL</code>.</p></dd>
 
 
 <dt id="arg-search">search<a class="anchor" aria-label="anchor" href="#arg-search"></a></dt>
-<dd><p>(<code>NULL</code> | <code>character(1)</code>)<br>
+<dd><p>(<code>character(1)</code> | <code>NULL</code>)<br>
 Free-text search term. Default <code>NULL</code>.</p></dd>
 
 
 <dt id="arg-start-date">start_date<a class="anchor" aria-label="anchor" href="#arg-start-date"></a></dt>
-<dd><p>(<code>NULL</code> | <code>character(1)</code>)<br>
+<dd><p>(<code>character(1)</code> | <code>NULL</code>)<br>
 Board approval start date in <code>"YYYY-MM-DD"</code> format. Default <code>NULL</code>.</p></dd>
 
 
 <dt id="arg-end-date">end_date<a class="anchor" aria-label="anchor" href="#arg-end-date"></a></dt>
-<dd><p>(<code>NULL</code> | <code>character(1)</code>)<br>
+<dd><p>(<code>character(1)</code> | <code>NULL</code>)<br>
 Board approval end date in <code>"YYYY-MM-DD"</code> format. Default <code>NULL</code>.</p></dd>
 
 
 <dt id="arg-limit">limit<a class="anchor" aria-label="anchor" href="#arg-limit"></a></dt>
-<dd><p>(<code>NULL</code> | <code>integer(1)</code>)<br>
+<dd><p>(<code>integer(1)</code> | <code>NULL</code>)<br>
 The maximum number of projects to return. Default <code>NULL</code>. If <code>NULL</code>, all matching projects are
 returned, which can take many requests for broad queries. Projects are returned in descending
 order of <code>id</code>, so the most recently created projects come first.</p></dd>

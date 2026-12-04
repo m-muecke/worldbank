@@ -33,7 +33,7 @@ fone_view(view_id, ..., limit = NULL)
 
 - limit:
 
-  (`NULL` \| `integer(1)`)  
+  (`integer(1)` \| `NULL`)  
   The maximum number of rows to return. Default `NULL`. If `NULL`, all
   rows are returned.
 

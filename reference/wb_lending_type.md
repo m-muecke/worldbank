@@ -16,7 +16,7 @@ wb_lending_type(type = NULL, lang = "en")
 
 - type:
 
-  (`NULL` \| [`character()`](https://rdrr.io/r/base/character.html))  
+  ([`character()`](https://rdrr.io/r/base/character.html) \| `NULL`)  
   Lending type to query. Default `NULL`. If `NULL`, all types are
   returned.
 

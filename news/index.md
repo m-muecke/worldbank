@@ -4,6 +4,8 @@
 
 ## worldbank 0.11.1
 
+CRAN release: 2026-11-17
+
 - [`wb_document()`](https://m-muecke.github.io/worldbank/reference/wb_document.md)
   and
   [`wb_project()`](https://m-muecke.github.io/worldbank/reference/wb_project.md)

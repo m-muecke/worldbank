@@ -22,13 +22,13 @@ pip_cp(
 
 - country:
 
-  (`NULL` \| [`character()`](https://rdrr.io/r/base/character.html))  
+  ([`character()`](https://rdrr.io/r/base/character.html) \| `NULL`)  
   Countries for which statistics are to be computed, specified as ISO3
   codes. Default `NULL`.
 
 - povline:
 
-  (`NULL` \| `numeric(1)`)  
+  (`numeric(1)` \| `NULL`)  
   Poverty line to be used to compute poverty measures, between `0` and
   `2700`. Poverty lines are only accepted up to 3 decimals. Default
   `NULL`, which uses the international poverty line of the requested
@@ -36,17 +36,17 @@ pip_cp(
 
 - release_version:
 
-  (`NULL` \| `character(1)` \| `numeric(1)`)  
+  (`character(1)` \| `numeric(1)` \| `NULL`)  
   Version of the data release in YYYYMMDD format. Default `NULL`.
 
 - ppp_version:
 
-  (`NULL` \| `character(1)` \| `numeric(1)`)  
+  (`character(1)` \| `numeric(1)` \| `NULL`)  
   Version of the data in YYYY format. Default `NULL`.
 
 - version:
 
-  (`NULL` \| `character(1)`)  
+  (`character(1)` \| `NULL`)  
   Version of the data. Default `NULL`.
 
 ## Value

@@ -21,22 +21,22 @@ pip_aux(
 
 - table:
 
-  (`NULL` \| `character(1)`)  
+  (`character(1)` \| `NULL`)  
   Table to be returned. Default `NULL`.
 
 - release_version:
 
-  (`NULL` \| `character(1)` \| `numeric(1)`)  
+  (`character(1)` \| `numeric(1)` \| `NULL`)  
   Version of the data release in YYYYMMDD format. Default `NULL`.
 
 - ppp_version:
 
-  (`NULL` \| `character(1)` \| `numeric(1)`)  
+  (`character(1)` \| `numeric(1)` \| `NULL`)  
   Version of the data in YYYY format. Default `NULL`.
 
 - version:
 
-  (`NULL` \| `character(1)`)  
+  (`character(1)` \| `NULL`)  
   Version of the data. Default `NULL`.
 
 ## Value

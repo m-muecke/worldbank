@@ -16,7 +16,7 @@ wb_topic(topic = NULL, lang = "en")
 
 - topic:
 
-  (`NULL` \| [`character()`](https://rdrr.io/r/base/character.html))  
+  ([`character()`](https://rdrr.io/r/base/character.html) \| `NULL`)  
   Topic to query. Default `NULL`. If `NULL`, all topics are returned.
 
 - lang:

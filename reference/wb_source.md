@@ -16,7 +16,7 @@ wb_source(source = NULL, lang = "en")
 
 - source:
 
-  (`NULL` \| [`character()`](https://rdrr.io/r/base/character.html))  
+  ([`character()`](https://rdrr.io/r/base/character.html) \| `NULL`)  
   Source to query. Default `NULL`. If `NULL`, all sources are returned.
 
 - lang:

@@ -16,7 +16,7 @@ wb_region(region = NULL, lang = "en")
 
 - region:
 
-  (`NULL` \| [`character()`](https://rdrr.io/r/base/character.html))  
+  ([`character()`](https://rdrr.io/r/base/character.html) \| `NULL`)  
   Region to query. Default `NULL`. If `NULL`, all regions are returned.
 
 - lang:

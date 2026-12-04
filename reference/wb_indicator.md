@@ -16,7 +16,7 @@ wb_indicator(indicator = NULL, lang = "en", source = NULL)
 
 - indicator:
 
-  (`NULL` \| `character(1)`)  
+  (`character(1)` \| `NULL`)  
   Indicator to query. Default `NULL`. If `NULL`, all indicators are
   returned.
 
@@ -27,7 +27,7 @@ wb_indicator(indicator = NULL, lang = "en", source = NULL)
 
 - source:
 
-  (`NULL` \| `integer(1)`)  
+  (`integer(1)` \| `NULL`)  
   ID of the source to query, as listed by
   [`wb_source()`](https://m-muecke.github.io/worldbank/reference/wb_source.md).
   Default `NULL`, which uses the API default.

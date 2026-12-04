@@ -29,21 +29,21 @@ pip_group(
 
 - country:
 
-  (`NULL` \| [`character()`](https://rdrr.io/r/base/character.html))  
+  ([`character()`](https://rdrr.io/r/base/character.html) \| `NULL`)  
   Countries for which statistics are to be computed, specified as ISO3
   codes. Default `NULL`.
 
 - year:
 
-  (`NULL` \| [`character()`](https://rdrr.io/r/base/character.html) \|
-  [`numeric()`](https://rdrr.io/r/base/numeric.html))  
+  ([`character()`](https://rdrr.io/r/base/character.html) \|
+  [`numeric()`](https://rdrr.io/r/base/numeric.html) \| `NULL`)  
   Years for which statistics are to be computed, specified as YYYY, or
   `"all"` for every available year or `"MRV"` for the most recent year.
   Default `NULL`, which returns every available year.
 
 - povline:
 
-  (`NULL` \| `numeric(1)`)  
+  (`numeric(1)` \| `NULL`)  
   Poverty line to be used to compute poverty measures, between `0` and
   `2700`. Poverty lines are only accepted up to 3 decimals. Default
   `NULL`, which uses the international poverty line of the requested
@@ -51,7 +51,7 @@ pip_group(
 
 - popshare:
 
-  (`NULL` \| `numeric(1)`)  
+  (`numeric(1)` \| `NULL`)  
   Proportion of the population living below the poverty line, between
   `0` and `1`. Takes precedence over `povline`: if both are supplied,
   the poverty line is derived from `popshare`. Default `NULL`.
@@ -83,17 +83,17 @@ pip_group(
 
 - release_version:
 
-  (`NULL` \| `character(1)` \| `numeric(1)`)  
+  (`character(1)` \| `numeric(1)` \| `NULL`)  
   Version of the data release in YYYYMMDD format. Default `NULL`.
 
 - ppp_version:
 
-  (`NULL` \| `character(1)` \| `numeric(1)`)  
+  (`character(1)` \| `numeric(1)` \| `NULL`)  
   Version of the data in YYYY format. Default `NULL`.
 
 - version:
 
-  (`NULL` \| `character(1)`)  
+  (`character(1)` \| `NULL`)  
   Version of the data. Default `NULL`.
 
 ## Value

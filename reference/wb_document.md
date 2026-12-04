@@ -26,48 +26,48 @@ wb_document(
 
 - search:
 
-  (`NULL` \| `character(1)`)  
+  (`character(1)` \| `NULL`)  
   Free-text search term. Default `NULL`.
 
 - country:
 
-  (`NULL` \| [`character()`](https://rdrr.io/r/base/character.html))  
+  ([`character()`](https://rdrr.io/r/base/character.html) \| `NULL`)  
   Two-character World Bank country code(s) to filter by, e.g. `"BR"` or
   `c("BR", "IN")`. Matching is case insensitive, and documents for any
   of the given codes are returned. Default `NULL`.
 
 - type:
 
-  (`NULL` \| [`character()`](https://rdrr.io/r/base/character.html))  
+  ([`character()`](https://rdrr.io/r/base/character.html) \| `NULL`)  
   Document type(s) to filter by, e.g. `"Report"` or
   `"Project Appraisal Document"`. Documents of any of the given types
   are returned. Default `NULL`.
 
 - project:
 
-  (`NULL` \| [`character()`](https://rdrr.io/r/base/character.html))  
+  ([`character()`](https://rdrr.io/r/base/character.html) \| `NULL`)  
   Project ID(s) to filter by, e.g. `"P180429"`. Documents for any of the
   given projects are returned. Default `NULL`.
 
 - start_date:
 
-  (`NULL` \| `character(1)`)  
+  (`character(1)` \| `NULL`)  
   Document start date in `"YYYY-MM-DD"` format. Default `NULL`.
 
 - end_date:
 
-  (`NULL` \| `character(1)`)  
+  (`character(1)` \| `NULL`)  
   Document end date in `"YYYY-MM-DD"` format. Default `NULL`.
 
 - id:
 
-  (`NULL` \| [`character()`](https://rdrr.io/r/base/character.html))  
+  ([`character()`](https://rdrr.io/r/base/character.html) \| `NULL`)  
   Document ID(s) to filter by, as returned in the `id` column. Default
   `NULL`.
 
 - limit:
 
-  (`NULL` \| `integer(1)`)  
+  (`integer(1)` \| `NULL`)  
   The maximum number of documents to return. Default `NULL`. If `NULL`,
   all matching documents are returned, which can take many requests for
   broad queries. Documents are returned in descending order of `date`,

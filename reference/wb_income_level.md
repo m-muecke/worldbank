@@ -16,7 +16,7 @@ wb_income_level(income = NULL, lang = "en")
 
 - income:
 
-  (`NULL` \| [`character()`](https://rdrr.io/r/base/character.html))  
+  ([`character()`](https://rdrr.io/r/base/character.html) \| `NULL`)  
   Income level to query. Default `NULL`. If `NULL`, all levels are
   returned.
 

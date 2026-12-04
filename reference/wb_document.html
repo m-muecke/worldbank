@@ -66,46 +66,46 @@
 
 
 <dl><dt id="arg-search">search<a class="anchor" aria-label="anchor" href="#arg-search"></a></dt>
-<dd><p>(<code>NULL</code> | <code>character(1)</code>)<br>
+<dd><p>(<code>character(1)</code> | <code>NULL</code>)<br>
 Free-text search term. Default <code>NULL</code>.</p></dd>
 
 
 <dt id="arg-country">country<a class="anchor" aria-label="anchor" href="#arg-country"></a></dt>
-<dd><p>(<code>NULL</code> | <code><a href="https://rdrr.io/r/base/character.html" class="external-link">character()</a></code>)<br>
+<dd><p>(<code><a href="https://rdrr.io/r/base/character.html" class="external-link">character()</a></code> | <code>NULL</code>)<br>
 Two-character World Bank country code(s) to filter by, e.g. <code>"BR"</code> or <code>c("BR", "IN")</code>.
 Matching is case insensitive, and documents for any of the given codes are returned.
 Default <code>NULL</code>.</p></dd>
 
 
 <dt id="arg-type">type<a class="anchor" aria-label="anchor" href="#arg-type"></a></dt>
-<dd><p>(<code>NULL</code> | <code><a href="https://rdrr.io/r/base/character.html" class="external-link">character()</a></code>)<br>
+<dd><p>(<code><a href="https://rdrr.io/r/base/character.html" class="external-link">character()</a></code> | <code>NULL</code>)<br>
 Document type(s) to filter by, e.g. <code>"Report"</code> or <code>"Project Appraisal Document"</code>. Documents
 of any of the given types are returned. Default <code>NULL</code>.</p></dd>
 
 
 <dt id="arg-project">project<a class="anchor" aria-label="anchor" href="#arg-project"></a></dt>
-<dd><p>(<code>NULL</code> | <code><a href="https://rdrr.io/r/base/character.html" class="external-link">character()</a></code>)<br>
+<dd><p>(<code><a href="https://rdrr.io/r/base/character.html" class="external-link">character()</a></code> | <code>NULL</code>)<br>
 Project ID(s) to filter by, e.g. <code>"P180429"</code>. Documents for any of the given projects are
 returned. Default <code>NULL</code>.</p></dd>
 
 
 <dt id="arg-start-date">start_date<a class="anchor" aria-label="anchor" href="#arg-start-date"></a></dt>
-<dd><p>(<code>NULL</code> | <code>character(1)</code>)<br>
+<dd><p>(<code>character(1)</code> | <code>NULL</code>)<br>
 Document start date in <code>"YYYY-MM-DD"</code> format. Default <code>NULL</code>.</p></dd>
 
 
 <dt id="arg-end-date">end_date<a class="anchor" aria-label="anchor" href="#arg-end-date"></a></dt>
-<dd><p>(<code>NULL</code> | <code>character(1)</code>)<br>
+<dd><p>(<code>character(1)</code> | <code>NULL</code>)<br>
 Document end date in <code>"YYYY-MM-DD"</code> format. Default <code>NULL</code>.</p></dd>
 
 
 <dt id="arg-id">id<a class="anchor" aria-label="anchor" href="#arg-id"></a></dt>
-<dd><p>(<code>NULL</code> | <code><a href="https://rdrr.io/r/base/character.html" class="external-link">character()</a></code>)<br>
+<dd><p>(<code><a href="https://rdrr.io/r/base/character.html" class="external-link">character()</a></code> | <code>NULL</code>)<br>
 Document ID(s) to filter by, as returned in the <code>id</code> column. Default <code>NULL</code>.</p></dd>
 
 
 <dt id="arg-limit">limit<a class="anchor" aria-label="anchor" href="#arg-limit"></a></dt>
-<dd><p>(<code>NULL</code> | <code>integer(1)</code>)<br>
+<dd><p>(<code>integer(1)</code> | <code>NULL</code>)<br>
 The maximum number of documents to return. Default <code>NULL</code>. If <code>NULL</code>, all matching documents
 are returned, which can take many requests for broad queries. Documents are returned in
 descending order of <code>date</code>, so the most recent documents come first.</p></dd>

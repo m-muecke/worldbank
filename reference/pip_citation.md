@@ -16,17 +16,17 @@ pip_citation(release_version = NULL, ppp_version = NULL, version = NULL)
 
 - release_version:
 
-  (`NULL` \| `character(1)` \| `numeric(1)`)  
+  (`character(1)` \| `numeric(1)` \| `NULL`)  
   Version of the data release in YYYYMMDD format. Default `NULL`.
 
 - ppp_version:
 
-  (`NULL` \| `character(1)` \| `numeric(1)`)  
+  (`character(1)` \| `numeric(1)` \| `NULL`)  
   Version of the data in YYYY format. Default `NULL`.
 
 - version:
 
-  (`NULL` \| `character(1)`)  
+  (`character(1)` \| `NULL`)  
   Version of the data. Default `NULL`.
 
 ## Value
@@ -52,8 +52,8 @@ Other poverty and inequality statistics:
 # \donttest{
 pip_citation()
 #>                                                                                                                                      citation
-#> 1 World Bank (2026), Poverty and Inequality Platform (version 20260922_2021_01_02_PROD) [data set]. pip.worldbank.org. Accessed on 2026-11-16
+#> 1 World Bank (2026), Poverty and Inequality Platform (version 20260922_2021_01_02_PROD) [data set]. pip.worldbank.org. Accessed on 2026-12-04
 #>                    version date_accessed
-#> 1 20260922_2021_01_02_PROD    2026-11-16
+#> 1 20260922_2021_01_02_PROD    2026-12-04
 # }
 ```

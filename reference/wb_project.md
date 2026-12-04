@@ -25,13 +25,13 @@ wb_project(
 
 - id:
 
-  (`NULL` \| [`character()`](https://rdrr.io/r/base/character.html))  
+  ([`character()`](https://rdrr.io/r/base/character.html) \| `NULL`)  
   Project ID(s) to query, e.g. `"P163868"` or `c("P163868", "P180429")`.
   Default `NULL`. If provided, other filters are ignored.
 
 - country:
 
-  (`NULL` \| [`character()`](https://rdrr.io/r/base/character.html))  
+  ([`character()`](https://rdrr.io/r/base/character.html) \| `NULL`)  
   Two-character World Bank country code(s) to filter by, e.g. `"BR"` or
   `c("BR", "IN")`. Regional aggregates such as `"1W"` (World) or `"3A"`
   (Africa) are also accepted. Matching is case insensitive, and projects
@@ -39,14 +39,14 @@ wb_project(
 
 - status:
 
-  (`NULL` \| [`character()`](https://rdrr.io/r/base/character.html))  
+  ([`character()`](https://rdrr.io/r/base/character.html) \| `NULL`)  
   Project status(es) to filter by, each one of `"active"`, `"closed"`,
   `"dropped"`, or `"pipeline"`. Projects with any of the given statuses
   are returned. Default `NULL`.
 
 - region:
 
-  (`NULL` \| [`character()`](https://rdrr.io/r/base/character.html))  
+  ([`character()`](https://rdrr.io/r/base/character.html) \| `NULL`)  
   Region name(s) to filter by, e.g. `"South Asia"`. Matching is case
   insensitive and by substring, so `"Africa"` also matches
   `"Eastern and Southern Africa"` and `"Middle East and North Africa"`.
@@ -54,22 +54,22 @@ wb_project(
 
 - search:
 
-  (`NULL` \| `character(1)`)  
+  (`character(1)` \| `NULL`)  
   Free-text search term. Default `NULL`.
 
 - start_date:
 
-  (`NULL` \| `character(1)`)  
+  (`character(1)` \| `NULL`)  
   Board approval start date in `"YYYY-MM-DD"` format. Default `NULL`.
 
 - end_date:
 
-  (`NULL` \| `character(1)`)  
+  (`character(1)` \| `NULL`)  
   Board approval end date in `"YYYY-MM-DD"` format. Default `NULL`.
 
 - limit:
 
-  (`NULL` \| `integer(1)`)  
+  (`integer(1)` \| `NULL`)  
   The maximum number of projects to return. Default `NULL`. If `NULL`,
   all matching projects are returned, which can take many requests for
   broad queries. Projects are returned in descending order of `id`, so

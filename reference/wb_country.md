@@ -22,7 +22,7 @@ wb_country(
 
 - country:
 
-  (`NULL` \| [`character()`](https://rdrr.io/r/base/character.html))  
+  ([`character()`](https://rdrr.io/r/base/character.html) \| `NULL`)  
   Country to query. Default `NULL`. If `NULL`, all countries are
   returned.
 
@@ -33,21 +33,21 @@ wb_country(
 
 - region:
 
-  (`NULL` \| [`character()`](https://rdrr.io/r/base/character.html))  
+  ([`character()`](https://rdrr.io/r/base/character.html) \| `NULL`)  
   Region codes to filter by, as listed in the `code` column of
   [`wb_region()`](https://m-muecke.github.io/worldbank/reference/wb_region.md).
   Default `NULL`.
 
 - income_level:
 
-  (`NULL` \| [`character()`](https://rdrr.io/r/base/character.html))  
+  ([`character()`](https://rdrr.io/r/base/character.html) \| `NULL`)  
   Income level IDs to filter by, as listed by
   [`wb_income_level()`](https://m-muecke.github.io/worldbank/reference/wb_income_level.md).
   Default `NULL`.
 
 - lending_type:
 
-  (`NULL` \| [`character()`](https://rdrr.io/r/base/character.html))  
+  ([`character()`](https://rdrr.io/r/base/character.html) \| `NULL`)  
   Lending type IDs to filter by, as listed by
   [`wb_lending_type()`](https://m-muecke.github.io/worldbank/reference/wb_lending_type.md).
   Default `NULL`.
