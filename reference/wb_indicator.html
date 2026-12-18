@@ -106,6 +106,8 @@ such as <code>"(^|;)Health(;|$)"</code> to match a single topic exactly. The col
     <h2 id="ref-examples">Examples<a class="anchor" aria-label="anchor" href="#ref-examples"></a></h2>
     <div class="sourceCode"><pre class="sourceCode r"><code><span class="r-in"><span><span class="co"># \donttest{</span></span></span>
 <span class="r-in"><span><span class="fu">wb_indicator</span><span class="op">(</span><span class="st">"NY.GDP.MKTP.CD"</span><span class="op">)</span></span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> ⠙ iterating 1 done (0.0065/s) | 2m 33.9s</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> iterating <span style="color: #00BB00;">■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■ </span> 100% | ETA:  0s</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>               id              name unit source_id                 source_value</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> 1 NY.GDP.MKTP.CD GDP (current US$) &lt;NA&gt;         2 World Development Indicators</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>                                                                                                                                                                                                                                                                                                                                                                                                                                                                 source_note</span>
@@ -117,6 +119,8 @@ such as <code>"(^|;)Health(;|$)"</code> to match a single topic exactly. The col
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># an indicator can have several topics, separated by `;`</span></span></span>
 <span class="r-in"><span><span class="va">ind</span> <span class="op">&lt;-</span> <span class="fu">wb_indicator</span><span class="op">(</span><span class="st">"SE.ENR.PRSC.FM.ZS"</span><span class="op">)</span></span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> ⠙ iterating 1 done (0.0078/s) | 2m 8.7s</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> iterating <span style="color: #00BB00;">■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■ </span> 100% | ETA:  0s</span>
 <span class="r-in"><span><span class="va">ind</span><span class="op">[</span><span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"topic_id"</span>, <span class="st">"topic_value"</span><span class="op">)</span><span class="op">]</span></span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>       topic_id</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> 1 2;19;4;17;15</span>

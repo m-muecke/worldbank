@@ -141,11 +141,11 @@ subset(gdp, date >= 1980) |>
 
 ## Related work
 
-- [WDI](https://github.com/vincentarelbundock/WDI): R package to
-  download World Bank data
-- [pipr](https://github.com/worldbank/pipr): R client for the PIP
+- [WDI](https://CRAN.R-project.org/package=WDI): R package to download
+  World Bank data
+- [pipr](https://CRAN.R-project.org/package=pipr): R client for the PIP
   Worldbank API
-- [wbstats](https://github.com/gshs-ornl/wbstats): R package for
+- [wbstats](https://CRAN.R-project.org/package=wbstats): R package for
   searching and downloading data from the World Bank API
-- [wbwdi](https://github.com/econdataverse/r-wbwdi): R package to
+- [wbwdi](https://CRAN.R-project.org/package=wbwdi): R package to
   download World Bank indicator data

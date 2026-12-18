@@ -159,6 +159,8 @@ Other indicators data:
 # \donttest{
 # single indicator for a single country (all available years)
 ind <- wb_data("NY.GDP.MKTP.CD", "US")
+#> ⠙ iterating 1 done (0.011/s) | 1m 29.9s
+#> iterating ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  100% | ETA:  0s
 head(ind)
 #>   date   indicator_id    indicator_name country_id  country_name country_code
 #> 1 2025 NY.GDP.MKTP.CD GDP (current US$)         US United States          USA
@@ -199,6 +201,8 @@ head(ind)
 
 # latest available poverty rate for each country, even if from different years
 ind <- wb_data("SI.POV.DDAY", c("ALB", "BRA", "IND"), mrnev = 1)
+#> ⠙ iterating 1 done (0.033/s) | 30.2s
+#> iterating ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  100% | ETA:  0s
 ind[c("country_code", "date", "value")]
 #>   country_code date value
 #> 1          ALB 2020   0.3
@@ -207,6 +211,8 @@ ind[c("country_code", "date", "value")]
 
 # include the per-observation footnotes
 ind <- wb_data("SI.POV.DDAY", "ALB", footnote = TRUE)
+#> ⠙ iterating 1 done (0.015/s) | 1m 8.6s
+#> iterating ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  100% | ETA:  0s
 head(ind[c("date", "value", "footnote")])
 #>   date value
 #> 1 2020   0.3
@@ -225,6 +231,8 @@ head(ind[c("date", "value", "footnote")])
 
 # GDP as archived in the Africa Development Indicators, which ends in 2011
 ind <- wb_data("NY.GDP.MKTP.CD", "ZAF", source = 11)
+#> ⠙ iterating 1 done (0.016/s) | 1m 3.1s
+#> iterating ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  100% | ETA:  0s
 head(ind)
 #>   date   indicator_id    indicator_name country_id country_name country_code
 #> 1 2011 NY.GDP.MKTP.CD GDP (current US$)        ZAF South Africa          ZAF

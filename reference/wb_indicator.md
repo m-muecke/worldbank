@@ -79,6 +79,8 @@ Other indicators data:
 ``` r
 # \donttest{
 wb_indicator("NY.GDP.MKTP.CD")
+#> ⠙ iterating 1 done (0.0065/s) | 2m 33.9s
+#> iterating ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  100% | ETA:  0s
 #>               id              name unit source_id                 source_value
 #> 1 NY.GDP.MKTP.CD GDP (current US$) <NA>         2 World Development Indicators
 #>                                                                                                                                                                                                                                                                                                                                                                                                                                                                 source_note
@@ -90,6 +92,8 @@ wb_indicator("NY.GDP.MKTP.CD")
 
 # an indicator can have several topics, separated by `;`
 ind <- wb_indicator("SE.ENR.PRSC.FM.ZS")
+#> ⠙ iterating 1 done (0.0078/s) | 2m 8.7s
+#> iterating ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  100% | ETA:  0s
 ind[c("topic_id", "topic_value")]
 #>       topic_id
 #> 1 2;19;4;17;15

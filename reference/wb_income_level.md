@@ -55,6 +55,8 @@ Other indicators data:
 ``` r
 # \donttest{
 wb_income_level()
+#> ⠙ iterating 1 done (0.02/s) | 51s
+#> iterating ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  100% | ETA:  0s
 #>    id iso2code               value
 #> 1 HIC       XD         High income
 #> 2 INX       XY      Not classified

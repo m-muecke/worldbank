@@ -112,6 +112,8 @@ Other indicators data:
 ``` r
 # \donttest{
 country <- wb_country()
+#> ⠙ iterating 1 done (0.012/s) | 1m 22.3s
+#> iterating ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  100% | ETA:  0s
 head(country)
 #>   country_id country_code                country_name region_id region_code
 #> 1        ABW           AW                       Aruba       LCN          ZJ
